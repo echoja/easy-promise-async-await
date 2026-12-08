@@ -1,12 +1,8 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    "group:all",
-    "schedule:earlyMondays"
+    "github>echoja/renovate-config"
   ],
   "rangeStrategy": "bump",
-  "prHourlyLimit": 0,
-  "prConcurrentLimit": 0,
   "updateNotScheduled": false
 }
